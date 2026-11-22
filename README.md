@@ -22,7 +22,7 @@ system.
 
 ```
 $ ./build.sh init
-2026-08-27T18:07:44Z INFO image sh mirror.gcr.io/library/alpine:3.24.1
+2026-08-27T18:07:44Z INFO image sh mirror.gcr.io/library/alpine:3.24.4
 2026-08-27T18:07:44Z INFO ====> init
 2026-08-27T18:07:44Z INFO cmd sh mkdir -p .build
 ```
@@ -37,7 +37,7 @@ However, it executes in the controlled environment of the build container.
 ```
 . volund/lib/core
 
-volund_image sh mirror.gcr.io/library/alpine:3.24.1
+volund_image sh mirror.gcr.io/library/alpine:3.24.4
 
 init() {
     volund_cmd sh mkdir -p .build

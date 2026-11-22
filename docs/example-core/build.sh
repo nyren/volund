@@ -8,7 +8,7 @@ cd "$(dirname "$0")"
 . ../../lib/core
 
 # Alias a container image. volund_cmd / volund_script use the alias, not the tag.
-volund_image sh mirror.gcr.io/library/alpine:3.24.1
+volund_image sh mirror.gcr.io/library/alpine:3.24.4
 
 volund_default "clean init build verify"
 

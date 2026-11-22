@@ -11,7 +11,7 @@ cd "$(dirname "$0")/.."
 . lib/core
 . tests/_helper.sh
 
-TEST_IMAGE='mirror.gcr.io/library/alpine:3.24.1'
+TEST_IMAGE='mirror.gcr.io/library/alpine:3.24.4'
 
 # --- Tests ---
 
@@ -85,8 +85,8 @@ test_cmd_real() {
         volund_clean
         volund_image sh "$TEST_IMAGE"
 
-        out=$(volund_cmd sh cat /etc/os-release | grep '^VERSION_ID=3.24.1')
-        [ "$out" = "VERSION_ID=3.24.1" ] || { echo "wrong cmd output: $out"; exit 1; }
+        out=$(volund_cmd sh cat /etc/os-release | grep '^VERSION_ID=3.24.4')
+        [ "$out" = "VERSION_ID=3.24.4" ] || { echo "wrong cmd output: $out"; exit 1; }
     ) || failed=1
     cleanup_test_volund $failed
     if [ $failed -eq 0 ]; then
@@ -247,7 +247,7 @@ echo "script end"
 EOF
 
         volund_load_vars
-        [ "${v_os_release:-}" = "3.24.1" ] || { echo "wrong persisted var content: '$v_os_release'"; exit 1; }
+        [ "${v_os_release:-}" = "3.24.4" ] || { echo "wrong persisted var content: '$v_os_release'"; exit 1; }
 
         # shellcheck disable=SC2034
         FORCE_COLOR=0
