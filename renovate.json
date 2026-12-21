@@ -7,12 +7,11 @@
   "customManagers": [
     {
       "customType": "regex",
-      "description": "Released container images in build.sh, TEST_IMAGE and the README and docs examples",
+      "description": "Released container images in build.sh and the README and docs examples.",
       "managerFilePatterns": [
         "/^README\\.md$/",
         "/^build\\.sh$/",
-        "/^docs\\//",
-        "/^tests\\//"
+        "/^docs\\//"
       ],
       "matchStrings": [
         "(?<depName>(?:mirror\\.gcr\\.io|ghcr\\.io/nyren/volund-release)/[a-z0-9._/-]+):(?<currentValue>[0-9][A-Za-z0-9._-]*[A-Za-z0-9])"
